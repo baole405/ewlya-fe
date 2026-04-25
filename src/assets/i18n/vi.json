@@ -1,0 +1,48 @@
+{
+  "COMMON": {
+    "APP_NAME": "DarkStar",
+    "ADMIN": "Quản trị viên",
+    "LOGOUT": "ĐĂNG XUẤT",
+    "SETTINGS": "CÀI ĐẶT",
+    "ACTIONS": "Hành động"
+  },
+  "SIDEBAR": {
+    "PLATFORM": "Nền tảng",
+    "DASHBOARD": "Bàn làm việc",
+    "MEMBERS": "Thành viên",
+    "SEASONS": "Mùa giải",
+    "PROGRESSION": "Kiểm tra Tiến độ",
+    "ACCOUNT": "Tài khoản",
+    "SUPPORT": "Hỗ trợ",
+    "FEEDBACK": "Góp ý",
+    "NOTIFICATIONS": "Thông báo",
+    "SETTINGS": "Cài đặt",
+    "LOGOUT": "Đăng xuất",
+    "BACK_TO_HOME": "Quay lại trang chủ"
+  },
+  "DASHBOARD": {
+    "WELCOME": "Chào mừng trở lại",
+    "BREADCRUMB_ROOT": "DarkStar",
+    "BREADCRUMB_ADMIN": "Admin"
+  },
+  "SETTINGS": {
+    "TITLE": "Cài đặt",
+    "DESCRIPTION": "Quản lý các cài đặt ứng dụng của bạn.",
+    "LANGUAGE": "Ngôn ngữ",
+    "LANGUAGE_DESCRIPTION": "Chọn ngôn ngữ ưu tiên của bạn.",
+    "EN": "Tiếng Anh",
+    "VI": "Tiếng Việt"
+  },
+  "PROGRESSION": {
+    "TITLE": "Kiểm tra Tiến độ",
+    "DESCRIPTION": "Theo dõi việc hoàn thành các nhiệm vụ cụ thể cho thành viên chính thức.",
+    "CREATE_CHECK": "Tạo đợt kiểm tra mới",
+    "FORM_TITLE": "Tiêu đề",
+    "FORM_DESCRIPTION": "Mô tả",
+    "STATUS_COMPLETED": "Đã hoàn thành",
+    "STATUS_PENDING": "Chưa xong",
+    "NOTE": "Ghi chú",
+    "REQUIRED_NOTE": "Bắt buộc ghi chú nếu chưa hoàn thành",
+    "REPORT": "Tổng kết báo cáo"
+  }
+}
